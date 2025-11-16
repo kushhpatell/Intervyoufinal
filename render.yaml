@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: intervyou-server
+    env: node
+    plan: free
+    root: server
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    branch: main
+    repo: "<replace-with-your-git-repo-ssh-or-https>"
+    autoDeploy: true
+services:
+  - type: web
+    name: intervyou-backend
+    env: node
+    plan: free
+    buildCommand: cd server && npm install && npm run build
+    startCommand: cd server && node dist/index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+
+
+

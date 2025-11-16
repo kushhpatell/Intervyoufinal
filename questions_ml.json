@@ -1,0 +1,37 @@
+[
+  {
+    "question": "What is overfitting in machine learning and how do you prevent it?",
+    "difficulty": "easy",
+    "answer": "Overfitting is when a model learns noise from training data; prevent it with regularization, more data, cross-validation, or early stopping."
+  },
+  {
+    "question": "Explain the bias–variance tradeoff.",
+    "difficulty": "easy",
+    "answer": "Bias is error from wrong assumptions, variance is sensitivity to data; balance them by adjusting model complexity and regularization."
+  },
+  {
+    "question": "Describe how gradient descent works and name a common variant.",
+    "difficulty": "medium",
+    "answer": "Gradient descent updates parameters opposite the gradient; Adam is a common variant using momentum and adaptive learning rates."
+  },
+  {
+    "question": "How do you handle imbalanced classification datasets?",
+    "difficulty": "medium",
+    "answer": "Use resampling (oversample/undersample), class weights, appropriate metrics (F1/AUC), or synthetic sampling like SMOTE."
+  },
+  {
+    "question": "Compare L1 vs L2 regularization and when to use each.",
+    "difficulty": "medium",
+    "answer": "L1 yields sparse models (feature selection); L2 shrinks coefficients smoothly. Use L1 for sparsity, L2 to reduce variance."
+  },
+  {
+    "question": "How would you evaluate a time-series forecasting model?",
+    "difficulty": "hard",
+    "answer": "Use time-aware splits (rolling/expanding windows), avoid shuffling, evaluate on future windows and use horizon-specific metrics."
+  },
+  {
+    "question": "Explain the transformer self-attention mechanism and why positional encoding is required.",
+    "difficulty": "hard",
+    "answer": "Self-attention computes weighted interactions via queries/keys/values; positional encoding provides token order since attention is permutation-invariant."
+  }
+]
